@@ -51,7 +51,7 @@ public extension Date {
 		var dates: [Date] = []
 		var currentDate = startDate
 
-		while currentDate <= endDate {
+		while currentDate.timeIntervalSinceReferenceDate <= endDate.timeIntervalSinceReferenceDate {
 			dates.append(currentDate)
 			currentDate = (currentDate + increment(currentDate))
 		}

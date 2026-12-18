@@ -1,4 +1,4 @@
-// swift-tools-version:5.5
+// swift-tools-version:5.10
 import PackageDescription
 
 let package = Package(
@@ -13,13 +13,7 @@ let package = Package(
     ],
     dependencies: [],
     targets: [
-        .target(
-            name: "SwiftDate",
-            dependencies: [],
-			resources: [
-				.copy("Formatters/RelativeFormatter/langs"),
-                .process("Resources")
-			]),
+        .target(name: "SwiftDate"),
         .testTarget(
             name: "SwiftDateTests",
             dependencies: ["SwiftDate"])
